@@ -1,0 +1,6 @@
+{
+  "name": "ResitTermal",
+  "description": "Aplikasi POS luar talian untuk mencetak resit transaksi pembayaran ke pencetak termal Bluetooth tanpa data internet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

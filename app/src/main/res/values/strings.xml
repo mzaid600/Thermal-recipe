@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ResitTermal</string>
+    <string name="offline_badge">Luar Talian • Tanpa Internet</string>
+    <string name="nav_pos">Kaunter</string>
+    <string name="nav_designer">Reka Resit</string>
+    <string name="nav_history">Rekod</string>
+    <string name="nav_printer">Pencetak</string>
+</resources>
